@@ -1,0 +1,10 @@
+.projects-swiper .swiper-slide {
+    height: 80%;
+    margin: auto;
+}
+
+.projects-swiper .swiper-slide-active {
+    height: 100%;
+    filter: blur(0);
+    z-index: 100;
+}

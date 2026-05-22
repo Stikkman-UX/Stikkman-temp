@@ -1,0 +1,11 @@
+.carousel-section .swiper {
+    height: auto;
+}
+
+.carousel-section .swiper-3d {
+    perspective: 100px;
+}
+
+.carousel-section .swiper-slide-active {
+    scale: 0.75;
+}

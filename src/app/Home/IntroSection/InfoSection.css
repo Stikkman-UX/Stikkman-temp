@@ -1,0 +1,34 @@
+#parent {
+    transform-style: preserve-3d;
+}
+
+#intro-svg {
+    transform: scale(0.8);
+    transform: rotateX(-13deg) rotateY(27deg) rotateZ(-40deg);
+    transform-origin: center;
+}
+
+@keyframes moveBlob {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(200px);
+    }
+}
+
+/* Animation for Blob 1 */
+.info-section-animate-image {
+    animation: moveBlob 1.8s ease-in-out infinite alternate;
+}
+
+/* Animation for Blob 2 */
+.animate-blob2 {
+    animation: moveBlob 2s ease-in-out infinite alternate;
+}
+
+/* Animation for Blob 3 */
+.animate-blob3 {
+    animation: moveBlob 1.5s ease-in-out infinite alternate;
+}

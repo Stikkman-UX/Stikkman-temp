@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/  # Restrict access to API routes
+Allow: /
+
+Sitemap: https://www.triaimenterprise.com/sitemap.xml

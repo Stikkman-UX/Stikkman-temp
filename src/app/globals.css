@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'CabinetGrotesk-Thin';
+  src: url('/fonts/cabinet/CabinetGrotesk-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Extralight';
+  src: url('/fonts/cabinet/CabinetGrotesk-Extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Light';
+  src: url('/fonts/cabinet/CabinetGrotesk-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Regular';
+  src: url('/fonts/cabinet/CabinetGrotesk-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Medium';
+  src: url('/fonts/cabinet/CabinetGrotesk-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Bold';
+  src: url('/fonts/cabinet/CabinetGrotesk-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk-Extrabold';
+  src: url('/fonts/cabinet/CabinetGrotesk-Extrabold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  /* cursor: url('/circle-cursor.svg') 15 15, auto; */
+  interpolate-size: allow-keywords;
+}
+
+/* loader animaiton */
+.animate-fill{
+  animation: animate-fill 1.5s ease-in-out infinite;
+}
+.animate-text-loader{
+  animation: animate-fill 1.5s ease-in-out infinite;
+}
+
+@keyframes animate-fill {
+  0% {
+    fill: rgba(57,43,85,1);
+  }
+  50% {
+    fill: rgba(57,43,85,0.4);
+  }
+  100% {
+    fill: rgba(57,43,85,1);
+  }
+}
+
+@keyframes animate-fill {
+  0% {
+    color: rgba(57,43,85,1);
+  }
+  50% {
+    color: rgba(57,43,85,0.4);
+  }
+  100% {
+    color: rgba(57,43,85,1);
+  }
+}
+
+/* hero text stagger */
+.stagger-text{
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.1s linear;
+}
+
+.projects::-webkit-scrollbar,
+.perspective-container::-webkit-scrollbar {
+  display: none;
+  scrollbar-width: none;
+}
+
+.perspective-container {
+  perspective: 1000px;
+}
+
+@keyframes carousel {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes carousel-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-carousel {
+  animation: 30s carousel infinite linear;
+}
+
+.animate-carousel-reverse {
+  animation: 30s carousel-reverse infinite linear;
+}
+
+
+@media screen and (max-width: 768px) {
+  .wrapper-div {
+    background: linear-gradient(90deg, #261e36 1%, #392b55, #392b55 50%, #392b55), none
+  }
+}

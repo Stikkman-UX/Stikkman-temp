@@ -1,0 +1,12 @@
+{
+    "singleQuote": false,
+    "tabWidth": 2,
+    "arrowParens": "always",
+    "printWidth": 80,
+    "semi": true,
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "jsxSingleQuote": false,
+    "endOfLine": "auto",
+    "htmlWhitespaceSensitivity": "css"
+}
